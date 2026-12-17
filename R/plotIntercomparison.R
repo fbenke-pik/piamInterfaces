@@ -114,8 +114,8 @@ plotIntercomparison <- function(mifFile, outputDirectory = "output", summationsF
                              userinfo = "all in one file, and/or one file per model, scenario")
   }
   if (any(c("model", "scenario", "region", "period") %in% interactive)) {
-    data <- quitte::chooseFilter(data, types = intersect(c("model", "scenario", "region", "period"), interactive),
-                                 keep = list(region = mainReg))
+    data <- chooseFilter(data, types = intersect(c("model", "scenario", "region", "period"), interactive),
+                         keep = list(region = mainReg))
   }
   lineplotVariables <- sort(intersect(lineplotVariables, unique(data$variable)))
   availableForAreaplot <- removeNo(names(summationList)) %in% intersect(areaplotVariables, unique(data$variable))

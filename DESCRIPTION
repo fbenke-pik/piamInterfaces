@@ -1,8 +1,8 @@
 Type: Package
 Package: piamInterfaces
 Title: Project specific interfaces to REMIND / MAgPIE
-Version: 0.66.1
-Date: 2026-12-10
+Version: 0.66.2
+Date: 2026-12-17
 Authors@R: c(
     person("Falk", "Benke", , "benke@pik-potsdam.de", role = c("aut", "cre")),
     person("Oliver", "Richters", role = "aut")
@@ -37,4 +37,4 @@ Config/testthat/parallel: true
 Config/testthat/edition: 3
 Config/testthat/start-first: plotIntercomparison, generateIIASASubmission, checkSummations
 Config/Needs/website: tidyverse/tidytemplate
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
